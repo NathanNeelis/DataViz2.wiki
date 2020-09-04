@@ -41,3 +41,7 @@ Omdat ons overleg online ging hebben we besloten de taken te delen en heb ik (Na
 
 
 ### Zachte datavisualisatie
+Via Discord hebben we overlegd welke mogelijkheden we hebben voor het maken van de zachte datavisualisatie.  
+In deze visualisatie geven wij op een creatieve manier weer in welke volgorde wij welke prullenbak zijn tegengekomen en of deze beklad is met graffiti of niet.  
+Omdat ons overleg online ging hebben we besloten de taken te delen en heeft Justin de zachte datavisualisatie uitgewerkt.  
+![prullenbakken-(3)](https://user-images.githubusercontent.com/55492381/92219665-29644480-ee9b-11ea-89eb-cb67c6f13f8f.jpg)
