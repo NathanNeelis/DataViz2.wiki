@@ -26,9 +26,11 @@ De data variabelen die wij gaan bijhouden zijn de volgende;
 * Materiaal
 
 ### Route
+De route is [hier](https://www.strava.com/activities/3990444527) online te zien.  
 <img width="584" alt="Schermafbeelding 2020-09-04 om 10 17 16" src="https://user-images.githubusercontent.com/55492381/92217300-d1780e80-ee97-11ea-95eb-c0b3b38bcd52.png">
 
-### Dataset
+### Dataset  
+De dataset is [hier](https://github.com/NathanNeelis/DataViz2/blob/master/datawalk_data.numbers) te downloaden.  
 ![dataset](https://user-images.githubusercontent.com/55492381/92217701-57945500-ee98-11ea-937e-7e30afcaf140.jpg)
 
 ### Harde datavisualisatie 
