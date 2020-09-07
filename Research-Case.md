@@ -1,8 +1,5 @@
-## Research Case
-
-
 ### Wat is mijn onderwerp?
-Onderwerp: Identiteit  
+Onderwerp:  Identiteit  
 
 
 ### MindMap
