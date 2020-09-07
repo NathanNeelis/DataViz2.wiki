@@ -40,7 +40,14 @@ Wat vinden Nederlanders?
 3. https://www.trouw.nl/nieuws/waarom-is-zwarte-piet-zo-n-onderdeel-van-onze-identiteit-geworden~b13180e0/  
 
 ### Datasets
-1.   
+1. https://eenvandaag.assets.avrotros.nl/user_upload/PDF/Rapportage_peiling_Zwarte_Piet.pdf  
+
+2. https://eenvandaag.avrotros.nl/fileadmin/user_upload/PDF/Rapportage_zwarte_piet_def.pdf  
+
+3. https://www.statista.com/statistics/808670/share-of-people-celebrating-sinterklaas-saint-nicholas-in-the-netherlands-by-region/  
+
+4. 
+
 ### Zoekgeschiedenis
 ##### Zoekwoorden
 
