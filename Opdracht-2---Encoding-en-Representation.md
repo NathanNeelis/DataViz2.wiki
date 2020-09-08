@@ -1,0 +1,48 @@
+## Stap 1. Analyseren en Classificeren van de verzameling
+#### Kenmerken:  
+* Locatie
+* Materiaal
+* Kleur
+* Houdbaarheid
+* Dop/deksel
+* Zoet/hartig
+* Smaak
+* Geur
+* Zuivel
+* Vet per 100g / 100 ml
+* calorieën per 100g / 100ml
+* Aangebroken
+* Handbereik / snel vindbaar
+* Vaste plaats
+* Toegevoegde suikers
+* Substantie
+* Vorm
+* Inhoud g / ml
+
+_Foto toevoegen_
+
+## Stap 2. Abstraheren
+Een abstracte grafische weergaven van het kenmerk _locatie_.
+
+foto toevoegen
+
+## Stap 3. Toekennen van meerdere 'attributes' en ordenen
+Dit is een grafische weergaven van de volgende attributen:  
+* Locatie
+* Verpakkingsmateriaal
+* Zoet/hartig
+* Aangebroken
+
+## Stap 4.1: herhaal
+Dit is een grafische weergaven van de volgende attributen:  
+* Houdbaarheid
+* Kleur
+* Inhoud
+* Dop/deksel
+
+## Stap 4.2: herhaal
+Dit is een grafische weergaven van de volgende attributen:  
+* Substantie
+* Vet per 100g / 100ml
+* calorieën per 100g / 100ml
+* Zuivel
