@@ -32,6 +32,7 @@ Dit is een grafische weergaven van de volgende attributen:
 * Verpakkingsmateriaal
 * Zoet/hartig
 * Aangebroken
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-1.numbers)
 
 ## Stap 4.1: herhaal
 Dit is een grafische weergaven van de volgende attributen:  
@@ -39,6 +40,7 @@ Dit is een grafische weergaven van de volgende attributen:
 * Kleur
 * Inhoud
 * Dop/deksel
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-2.numbers)
 
 ## Stap 4.2: herhaal
 Dit is een grafische weergaven van de volgende attributen:  
@@ -46,3 +48,4 @@ Dit is een grafische weergaven van de volgende attributen:
 * Vet per 100g / 100ml
 * calorieën per 100g / 100ml
 * Zuivel
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-3.numbers)
