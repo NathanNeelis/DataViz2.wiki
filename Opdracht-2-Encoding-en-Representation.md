@@ -19,7 +19,7 @@
 * Vorm
 * Inhoud g / ml
 
-_Foto toevoegen_
+![IMG_2589](https://user-images.githubusercontent.com/55492381/92521247-3081ae80-f21d-11ea-9627-e59d49348366.JPG)
 
 ## Stap 2. Abstraheren
 Een abstracte grafische weergaven van het kenmerk _locatie_.
