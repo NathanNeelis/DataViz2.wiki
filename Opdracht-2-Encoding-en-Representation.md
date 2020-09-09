@@ -38,7 +38,7 @@ Dit is een grafische weergaven van de volgende attributen:
 * Zoet/hartig
 * Aangebroken  
 
-De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-1.numbers)
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-1(v2).csv)
 
 #### Schetsen en aantekeningen voor de eindschets
 ![Locatie_sketches](https://user-images.githubusercontent.com/55492381/92629567-c9bccd80-f2ce-11ea-91fd-c08745c372c2.jpg)
@@ -53,7 +53,7 @@ Dit is een grafische weergaven van de volgende attributen:
 * Inhoud
 * Dop/deksel  
 
-De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-2.numbers)  
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-2.csv)  
 
 #### Schetsen en aantekeningen voor de eindschets
 ![Houdbaarheid_Sketch](https://user-images.githubusercontent.com/55492381/92629688-fb359900-f2ce-11ea-91e2-41084926465c.jpg)
@@ -68,7 +68,7 @@ Dit is een grafische weergaven van de volgende attributen:
 * calorieën per 100g / 100ml
 * Zuivel  
 
-De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-3.numbers)
+De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-3.csv)
 
 #### Schetsen en aantekeningen voor de eindschets
 ![Houdbaarheid_def](https://user-images.githubusercontent.com/55492381/92629703-fe308980-f2ce-11ea-802b-3f94d0b98cf1.jpg)
