@@ -28,6 +28,7 @@ Een abstracte grafische weergaven van het kenmerk _locatie_.
 ![Single_Locatie_Sketches](https://user-images.githubusercontent.com/55492381/92629411-911cf400-f2ce-11ea-8419-edb686678aa9.jpg)
 
 #### Def schets
+In deze schets is te zien op welke locatie in de koelkast hoeveel items liggen.
 ![Single_Locatie_Def](https://user-images.githubusercontent.com/55492381/92629492-aa25a500-f2ce-11ea-882b-5612c95b4f6e.jpg)
 
 
@@ -44,6 +45,12 @@ De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/b
 ![Locatie_sketches](https://user-images.githubusercontent.com/55492381/92629567-c9bccd80-f2ce-11ea-91fd-c08745c372c2.jpg)
 
 #### Def schets
+Op deze schets is af te lezen op welke locatie hoeveel producten van welk materiaal liggen en of deze zoet of hartig zijn.  
+Een circle betekent dat het verpakkingsmateriaal van plastic is.  
+Een driehoek betekent dat het verpakkingsmateriaal van papier is.  
+En een vierkant betekent dat het verpakkingsmateriaal van glas is.  
+Als een product hartig is dan is deze oranje, als het zoet is dan roze en als het neutraal is heeft de vorm een blauwe kleur.  
+Als de vorm een dikke omlijning heeft dan is het product nog nieuw en niet aangebroken. De rest van de producten zijn al open gemaakt.  
 ![Locatie_def](https://user-images.githubusercontent.com/55492381/92629619-df31f780-f2ce-11ea-890b-c0604e5f81c4.jpg)
 
 ## Stap 4.1: herhaal
@@ -59,6 +66,10 @@ De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/b
 ![Houdbaarheid_Sketch](https://user-images.githubusercontent.com/55492381/92629688-fb359900-f2ce-11ea-91e2-41084926465c.jpg)
 
 #### Def schets
+In deze is af te lezen hoeveel producten in welk jaar over datum gaan.  
+Aan de kleur van de circles is te zien welke kleur het product heeft.  
+Aan de grootte is af te lezen hoeveel inhoud het product heeft volgens de verpakking.  
+En tot slot heeft de circle een omlijning als deze een dop of een deksel op het product heeft.  
 ![Houdbaarheid_def](https://user-images.githubusercontent.com/55492381/92629703-fe308980-f2ce-11ea-802b-3f94d0b98cf1.jpg)
 
 ## Stap 4.2: herhaal
@@ -74,4 +85,8 @@ De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/b
 ![vet_sketches](https://user-images.githubusercontent.com/55492381/92630202-c4ac4e00-f2cf-11ea-892c-09f34eb5908f.jpg)
 
 #### Def schets
+In deze schets is af te lezen welke substansie het product heeft;  
+Rood voor een vaste substansie en blauw voor een vloeibare substansie.  
+Het vet percentage lees je van links (0) naar rechts (100) en de grootte van de circle geeft aan hoeveel calorieën het product bevat per 100 g/ml.  
+Als de circle is ingekleurd betekent dit dat het een zuivel product is.  
 ![Vet_def](https://user-images.githubusercontent.com/55492381/92629760-11dbf000-f2cf-11ea-9a0f-5dfad5567c44.jpg)
