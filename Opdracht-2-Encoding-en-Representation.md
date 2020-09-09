@@ -71,7 +71,7 @@ Dit is een grafische weergaven van de volgende attributen:
 De ruwe data is [hier te downloaden.](https://github.com/NathanNeelis/DataViz2/blob/master/Koelkast-data-3.csv)
 
 #### Schetsen en aantekeningen voor de eindschets
-![Houdbaarheid_def](https://user-images.githubusercontent.com/55492381/92629703-fe308980-f2ce-11ea-802b-3f94d0b98cf1.jpg)
+![vet_sketches](https://user-images.githubusercontent.com/55492381/92630202-c4ac4e00-f2cf-11ea-892c-09f34eb5908f.jpg)
 
 #### Def schets
 ![Vet_def](https://user-images.githubusercontent.com/55492381/92629760-11dbf000-f2cf-11ea-9a0f-5dfad5567c44.jpg)
