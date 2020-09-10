@@ -11,7 +11,7 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 [Datasets](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#datasets)   
 
 
-### MindMap  
+## MindMap  
 [Link naar het Miroboard](https://miro.com/app/board/o9J_km4L6-I=/) met de mindmap.  
 ![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)
 
