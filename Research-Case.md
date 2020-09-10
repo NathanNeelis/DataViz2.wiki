@@ -66,6 +66,16 @@ Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterkla
 > Idealen van het Sinterklaasfeest  
 > Sinterklaas de goedgeefsheid in persoon. "We zorgen zelf, door elkaar cadeaus te geven, ervoor dat we delen en iets voor elkaar over hebben". Sinterklaas staat voor "onbaatzuchtigheid, aan je medemens denken". Spontaniteit, het onverwachte en verrassende worden daarbij door de ontvangers vooral gewaardeerd. Het bijzondere van Sinterklaas is dat hij "geeft om alle kinderen ongeacht geloof, kleur, sociale achtergrond, lief of stout iedereen krijgt iets.  
 
+**Artikel: Zwarte piet als splijtzwam**  
+Willem van ’t Spijker  
+29 maart 2019  
+bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/380882)  
+
+> **Samenvatting**  
+> In deze scriptie wordt onderzocht of de pro-Piet beweging een populistische grondslag heeft en de anti-Piet beweging een postkoloniale. De conclusie die wordt gemaakt door W. Van 't Spijker (2019) is dat de pro-Piet beweging een overtuigende populistische beweging is. En dat de anti-Piet beweging een postkoloniale grondslag heeft. In de samenkomst van deze twee bewegingen staat er een conflict waarbij door beide partijen naar het verleden verwezen wordt. Beide partijen gebruiken de geschiedenis op zo'n manier dat het de interpretatie van de tegengestelde partij uitsluit. Bij de pro-Piet beweging geven aan dat de traditie van Zwarte Piet een 'invented tradition' is. Een traditie die als heel oud geclaimd wordt, maar al die tijd al aan verandering ondergaan is. De anti-Piet beroepen zich op 'een eeuw Zwarte-Piet-protest' en is op die manier een langere traditie, die goed gedocumenteerd is ook een 'invented tradition' is.  
+  
+> W. Van 't Spijker (2019) zegt hierover; "Controverse over iemand Zwarte Piet noemen is niet hetzelfde als protest tegen het uiterlijk van Zwarte Piet, maar wordt door de tegenstanders van Zwarte Piet wel als zodanig naar verwezen".   
+
 
 #### Journalastieke artikelen
 1. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F  
