@@ -1,24 +1,20 @@
 ### Wat is mijn onderwerp?
-Onderwerp:  Identiteit  
+Gekregen onderwerp:  Identiteit  
+Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
 
-
-### MindMap
--- afbeelding --  
+### MindMap  
+![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)
 
 ### Onderzoeksvragen
 
+##### Hoofdvraag  
+**Is het Sinterklaasfeest racistisch of is het belangrijk voor de Nederlanse identiteit?**
 
-##### Hoofdvraag
-**Is het Sinterklaasfeest van belang voor de Nederlandse identiteit?**  
-
-##### Subvraag
+##### Subvragen  
 1. Wat houdt het Sinterklaasfeest in?  
 2. Wat is de Nederlandse identiteit?  
 3. Waarom zijn mensen tegen het feest?  
 4. Waarom zijn mensen voor het feest?  
-5. Wie is de doelgroep?  
-6. Moet het Sinterklaasfeest blijven bestaan?  
-
 
 ### Artikelen
 
