@@ -132,7 +132,15 @@ Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/
 
 > Dit waren de meest interessante argumenten, er zijn er nog een aantal. Door dit te lezen wordt je wel echt in de schoenen van de anti-Piet beweging meegenomen. Dit geeft mij een goed beeld hoe deze beweging met de argumenten van de pro-Piet beweging om gaan.
 
+**Artikel: Waarom velen Piet juist zwart willen houden**  
+Door: Jeroen Kester  
+Datum: 16-11-2018  
+Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/waarom-velen-piet-juist-zwart-willen-houden/)  
 
+> **Samenvatting:**  
+> Twee op de drie mensen wil Zwarte Piet houden. Blijkt uit onderzoek van EenVandaag.
+> De afgelopen jaren wilden steeds minder mensen vasthouden aan de traditionele Zwarte Piet, maar die trend stop dit jaar. Een veel voorkomende reden is de felheid waarmee de Anti-Piet demonstranten hun gelijk proberen te halen. Mensen hebben het gevoel dat dit steeds fanatieker en brutaler wordt. Zelfs de mensen die snappen waar de onvrede vandaan komt, zijn koppiger geworden. De ondervraagden nee het zeer kwalijk dat kinderen getuige moeten zijn van het gedoe rond het sinterklaasfeest. Vooral demonstraties tijdens de intocht gaan echt te ver. Zelfs als dit vreedzaam verloopt is toch 67 procent het hier mee oneens.  
+> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.  
 
 3. https://www.trouw.nl/nieuws/waarom-is-zwarte-piet-zo-n-onderdeel-van-onze-identiteit-geworden~b13180e0/  
 
