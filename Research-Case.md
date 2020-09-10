@@ -110,14 +110,29 @@ Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.av
 >   
 > Er is nog veel verdeeldheid over de verschillende verschijningsvormen van de pieten. Vooral de witte piet roept weerstand op. Veel mensen stellen de vergelijking wit en zwart juist de nadruk legt op de huidskleur, terwijl dat juist niet de bedoeling is. Ook is de herkenbaarheid van de pieten dan een probleem.  
 
-1. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F  
-Datum: 6-9  
-Vraag: Nederlandse identiteit  
+**Artikel: De meest gebruikte argumenten voor Zwarte Piet en enkele argumenten daar tegen.**  
+Door:Nederland Wordt Beter  
+Datum: 05 2015  
+Geraadpleegd op: 10-09-2020  
+Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/uploads/2015/05/De-meest-gebruikte-argumenten-voor-Zwarte-Piet.pdf)
+
+> **Samenvatting:**  
+> Dit artikel is geschreven door iemand die tegen de Zwarte Piet is. Hierdoor is het interessant om te lezen, welke argumenten de schrijver vind dat de mensen gebruiken die voor Zwarte Piet zijn. Elk argument wordt afgebrand in een uitleg.  
+
+> Argumenten voorstanders:  
+> * Het is een onschuldig kinderfeest.  
+> Maar voor kinderen mensen is het geen onschuldig feest maar een herinnering aan onderdrukking van grootouders, mishandeling en het feit dat ze zelf nog steeds anders worden behandeld om hun huidskleur.  
+
+> * Het is een traditie  
+> Alleen dat iets al heel lang op een bepaalde manier gebeurt is geen reden om er
+> mee door te gaan.  
+
+> * Zwarte Piet is zwart van de schoorsteen  
+> Dat verklaard niet de rode lippen, kroeshaar, gouden oorbellen en verbazingwekkend schone pakjes.  
+
+> Dit waren de meest interessante argumenten, er zijn er nog een aantal. Door dit te lezen wordt je wel echt in de schoenen van de anti-Piet beweging meegenomen. Dit geeft mij een goed beeld hoe deze beweging met de argumenten van de pro-Piet beweging om gaan.
 
 
-2. https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/draagvlak-voor-traditionele-zwarte-piet-loopt-terug/  
-Datum 7-9  
-Wat vinden Nederlanders?  
 
 3. https://www.trouw.nl/nieuws/waarom-is-zwarte-piet-zo-n-onderdeel-van-onze-identiteit-geworden~b13180e0/  
 
