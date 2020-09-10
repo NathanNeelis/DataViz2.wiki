@@ -31,7 +31,8 @@ Bron: [Wetenschappelijk artikel 1: Gevangen in een paradox: racisme in Nederland
 Uitgebreide samenvatting: [Hier een lange samenvatting]()
 
 > **Korte samenvatting:**  
-De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaas feest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
+Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capaciteiten, of kwaliteiten specifiek tot dat ras heeft. Voornamelijk zo dat dit ras hierdoor onderscheiden wordt als minder goed of beter dan andere rassen (Oxford English Dictonary).
+De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaasfeest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
 
 
 
