@@ -3,22 +3,23 @@ Gekregen onderwerp:  Identiteit
 Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
 
 ### MindMap  
+[Link naar het Miroboard](https://miro.com/app/board/o9J_km4L6-I=/) met de mindmap.  
 ![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)
 
-### Onderzoeksvragen
+## Onderzoeksvragen
 
-##### Hoofdvraag  
+### Hoofdvraag  
 **Is het Sinterklaasfeest racistisch of is het belangrijk voor de Nederlanse identiteit?**
 
-##### Subvragen  
+### Subvragen  
 1. Wat houdt het Sinterklaasfeest in?  
 2. Wat is de Nederlandse identiteit?  
 3. Waarom zijn mensen tegen het feest?  
 4. Waarom zijn mensen voor het feest?  
 
-### Artikelen
+## Artikelen
 
-#### Wetenschappelijke artikelen
+### Wetenschappelijke artikelen
 
 **Artikel: Gevangen in een paradox racisme in Nederland**  
 Geschreven door: Nancy Jouwe  
@@ -78,7 +79,7 @@ bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/3808
 > W. Van 't Spijker (2019) zegt hierover; "Controverse over iemand Zwarte Piet noemen is niet hetzelfde als protest tegen het uiterlijk van Zwarte Piet, maar wordt door de tegenstanders van Zwarte Piet wel als zodanig naar verwezen".   
 
 
-#### Journalastieke artikelen
+### Journalastieke artikelen
   
 **Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind**  
 Door: Barbara Vollebregt  
@@ -140,7 +141,7 @@ Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.
 
 3. https://www.trouw.nl/nieuws/waarom-is-zwarte-piet-zo-n-onderdeel-van-onze-identiteit-geworden~b13180e0/  
 
-### Datasets
+## Datasets
 1. https://eenvandaag.assets.avrotros.nl/user_upload/PDF/Rapportage_peiling_Zwarte_Piet.pdf  
 
 **Onderzoek: Uiterlijk van Zwarte Piet**  
