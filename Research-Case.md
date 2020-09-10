@@ -82,7 +82,22 @@ Wat vinden Nederlanders?
 ### Datasets
 1. https://eenvandaag.assets.avrotros.nl/user_upload/PDF/Rapportage_peiling_Zwarte_Piet.pdf  
 
-2. https://eenvandaag.avrotros.nl/fileadmin/user_upload/PDF/Rapportage_zwarte_piet_def.pdf  
+**Onderzoek: Uiterlijk van Zwarte Piet**  
+Opiniepanel Rapport  
+15 november 2019  
+Auteur: Lisette van Vliet en Jeroen kester  
+Bron: [Uiterlijk van Zwarte Piet](https://eenvandaag.avrotros.nl/fileadmin/user_upload/PDF/Rapportage_zwarte_piet_def.pdf)  
+
+> **Samenvatting**  
+> Uit dit onderzoek lees ik dat voor alle deelnemers van het onderzoek (40.000 deelnemers) bijna een vijfde (17%) Zwarte Piet als racistisch ziet. Maar van de 780 ondervraagde Nederlands met Antilliaanse en Surinaamse afkomst ervaart bijna driekwart (73%) Zwarte Piet wel als racistisch.   
+>   
+> Van alle deelnemers vind ruim 65% het onterecht dat er een maatschappelijke discussie wordt gevoerd over Zwarte Piet. En vind 68% dat het uiterlijk niet moet worden aangepast. Uitgelichte reacties laten zien dat de agressieve aanpak en protesten van de tegenhangers hier de reden van is. Een voorbeeld reactie is: "Hoe meer ze protesteren, hoe meer ik vind dat Zwarte Piet moet bijven".  
+
+> Opvallend is wel dat ondanks al deze gegevens 34% het er wel mee eens is dat als een kleine groep zich gediscrimineerd voelt wij serieus moeten overwegen om aanpassingen aan de Zwarte Piet te doen.  
+>   
+> De meningen over de roetveeg piet zijn iets meer verdeeld met 45% (ja) die het acceptabel vinden en 48% (nee) die aangeven dat het onderwerp dan nog steeds niet afgesloten is. Opvallend aan deze vraag is dat zowel de mensen die tegen zwarte piet zijn hier "nee" op zullen stemmen als mensen die willen dat Zwarte Piet zwart blijft en geen consessies willen doen. De volledige vraagstelling is: Als we vanaf nu een combinatie houden van roetveegpieten (met weinig tot heel veel roetvegen) en Zwarte Pieten, is wat jou betreft de discussie over de toekomst van (Zwarte) Piet dan afgesloten?  
+>   
+> Tot slot geeft 45% van alle ondervraagden aan minder zin in het Sinterklaasfeest te hebben door al deze discussies en commotie.  
 
 3. https://www.statista.com/statistics/808670/share-of-people-celebrating-sinterklaas-saint-nicholas-in-the-netherlands-by-region/  
 
