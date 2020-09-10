@@ -26,7 +26,8 @@ Onderwerp:  Identiteit
 
 **Artikel: Gevangen in een paradox racisme in Nederland**  
 Geschreven door: Nancy Jouwe  
-Op: 02-2016 (PDF meta data)  
+Datum: 02-2016 (PDF meta data)  
+Geraadpleegd op: 10-09-2020  
 Bron: [Wetenschappelijk artikel 1: Gevangen in een paradox: racisme in Nederland](https://d1wqtxts1xzle7.cloudfront.net/41881225/Racisme_Paradox_NJ.pdf?1454407107=&response-content-disposition=inline%3B+filename%3DGevangen_in_een_paradox_racisme_in_Neder.pdf&Expires=1599729950&Signature=aNjyBybeePydPCqbUPdNtXAGCUWaF0qFlGgTvoWe2KaPwVMvg0IT2lnD0h155Lvq0umhlq0kWv92zWKhxNNe2qmoVkwXjCVn0ZaGKAOs1jxHx8w03jbM1d1d0rxeGFlynKpUIxh4uuJNGmgHB0AtWBuDTqwHGzNqoKPFouGgrjHJvIoTUyr1ajXY9WU4KjSz0azjxSM9czgZaxoe9i8wm09dkDOUW-hFDAO~X~i0J1eEwaHjLnKs0ZY3fjwGGbinfStvHw9izUaDBonRrvIjeo9I96PIHgbuSLjDHlD3z1QgMBu-gPhnIY6hXM1YJ-CSGt-qKzJMsv7krcXBbFqAqA__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
 Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
 
@@ -35,7 +36,8 @@ Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capacite
 De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaasfeest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
 
 **Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland**  
-Geschreven door: Eline Mestdagh (2018)   
+Geschreven door: Eline Mestdagh (2018)  
+Geraadpleegd op: 10-09-2020   
 Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://d1wqtxts1xzle7.cloudfront.net/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf?1567182357=&response-content-disposition=inline%3B+filename%3DOver_Zwarte_Piet_Erkenning_en_Historisch.pdf&Expires=1599741673&Signature=ddkWU61V7hJB0Jog6RsTBv-B~PyeTVrAKsTXzgfn9XFKBYbmuAO1qFPvX5HPtzre95zQ-W08x1RX9~eyB4zOdOQ628GV-6N9SKU0MJnwp8GNY2FoVGkQodvTFEomKUjW2nNN7Ww8DlvnAiojzwcrJ9VgLSKkUOCJ2vMD6QDf8aOEtZbqmP0wXzpjWypeqmcgN9riT3Sx6czL8nONrYVdbDKsEB2gsNZrMGi3N6XA7aYq6EPf7x~vbt6HvEUTkSJbM-BJHsPCmXv0A8q1GY9wDkcjdWQnH5en4GdeEU6qRggXiq1AYi~rvxfguOTAHpu7BE7v0UckOCt6yxZ6bsIAqw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
 
 > **Samenvatting:**  
@@ -49,6 +51,7 @@ Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Neder
 **Artikel: Vragen over Zwarte Piet**  
 gepubliceerd op 30-11-2018; herziene versie van een tekst uit 2013  
 Geschreven door: Meertens Instituut  
+Geraadpleegd op: 10-09-2020  
 Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/faq/145825-vragen-over-zwarte-piet)  
 
 > **Korte Samenvatting**  
@@ -58,6 +61,7 @@ Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/fa
 
 **Artikel: Sinterklaas en Kerstmis. Verschillen, veranderingen, verklaringen**  
 Door: John Hesloot (1996).  
+Geraadpleegd op: 10-09-2020   
 Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterklaasResp20321_001.pdf)  
 
 > **Samenvatting**  
@@ -67,8 +71,9 @@ Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterkla
 > Sinterklaas de goedgeefsheid in persoon. "We zorgen zelf, door elkaar cadeaus te geven, ervoor dat we delen en iets voor elkaar over hebben". Sinterklaas staat voor "onbaatzuchtigheid, aan je medemens denken". Spontaniteit, het onverwachte en verrassende worden daarbij door de ontvangers vooral gewaardeerd. Het bijzondere van Sinterklaas is dat hij "geeft om alle kinderen ongeacht geloof, kleur, sociale achtergrond, lief of stout iedereen krijgt iets.  
 
 **Artikel: Zwarte piet als splijtzwam**  
-Willem van ’t Spijker  
-29 maart 2019  
+Door: Willem van ’t Spijker  
+Datum: 29 maart 2019  
+Geraadpleegd op: 10-09-2020  
 bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/380882)  
 
 > **Samenvatting**  
@@ -82,6 +87,7 @@ bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/3808
 **Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind**  
 Door: Barbara Vollebregt  
 Datum: 26 juni 2019, 8:13  
+Geraadpleegd op: 06-09-2020  
 bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F)  
 
 > **Samenvatting**
@@ -92,7 +98,17 @@ bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt
 > Als belangrijke tradities voor onze identiteit komen Koningsdag, de Elfstedentocht, oliebollen en de Nederlandse Vlag voor. Sinterklaas staat volgens dit onderzoek op de derde plaats voor het karakteristiekst voor Nederland.  
 
 
+**Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug**
+Door: Lisette van Vliet, Gijs Rademaker  
+Datum: 22-11-2017  
+Geraadpleegd op: 07-09-2020  
+Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/draagvlak-voor-traditionele-zwarte-piet-loopt-terug/)  
 
+> **Samenvatting:**
+> Uit een peiling van ruim 38.000 mensen concludeert Gijs Rademaker: "Je kunt duidelijk spreken van een trend. In de afgelopen vijf jaar is het draagvlak voor de traditionele Zwarte Piet afgebrokkeld met 20 procent.'   
+> Uit de cijfers is duidelijk op te maken (tot en met 2017) dat steeds meer mensen er minder zich vasthouden aan de oude traditie. Wel blijft nog steeds de meerderheid ervan overtuigd dat deze traditie niet moet worden aangepast.  
+>   
+> Er is nog veel verdeeldheid over de verschillende verschijningsvormen van de pieten. Vooral de witte piet roept weerstand op. Veel mensen stellen de vergelijking wit en zwart juist de nadruk legt op de huidskleur, terwijl dat juist niet de bedoeling is. Ook is de herkenbaarheid van de pieten dan een probleem.  
 
 1. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F  
 Datum: 6-9  
