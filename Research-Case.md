@@ -149,12 +149,9 @@ Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.
 > **Samenvatting:**  
 > Twee op de drie mensen wil Zwarte Piet houden. Blijkt uit onderzoek van EenVandaag.
 > De afgelopen jaren wilden steeds minder mensen vasthouden aan de traditionele Zwarte Piet, maar die trend stop dit jaar. Een veel voorkomende reden is de felheid waarmee de Anti-Piet demonstranten hun gelijk proberen te halen. Mensen hebben het gevoel dat dit steeds fanatieker en brutaler wordt. Zelfs de mensen die snappen waar de onvrede vandaan komt, zijn koppiger geworden. De ondervraagden nee het zeer kwalijk dat kinderen getuige moeten zijn van het gedoe rond het sinterklaasfeest. Vooral demonstraties tijdens de intocht gaan echt te ver. Zelfs als dit vreedzaam verloopt is toch 67 procent het hier mee oneens.  
-> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.  
-
-3. https://www.trouw.nl/nieuws/waarom-is-zwarte-piet-zo-n-onderdeel-van-onze-identiteit-geworden~b13180e0/  
+> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.   
 
 ## Datasets
-1. https://eenvandaag.assets.avrotros.nl/user_upload/PDF/Rapportage_peiling_Zwarte_Piet.pdf  
 
 **Onderzoek: Uiterlijk van Zwarte Piet**  
 Opiniepanel Rapport  
