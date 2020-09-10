@@ -101,7 +101,7 @@ Datum: 26 juni 2019, 8:13
 Geraadpleegd op: 06-09-2020  
 bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F)  
 
-> **Samenvatting**
+> **Samenvatting**  
 > Wat Nederland tot Nederland maakt is de Nederlandse taal, tradities en eigen vrijheid concludeert Barbara uit het onderzoek van het Sociaal Cultureel Planbureau. Helaas zijn deze cijfers nergens terug te vinden, en hierdoor wordt controleren erg lastig.  
 >   
 > Het is het eerste onderzoek naar de Nederlandse identiteit van het SCP. In het onderzoek zijn 5500 Nederlanders ondervraagd uit verschillende bevolkingslagen. De conclusie uit dit onderzoek is dat de meningen niet veel verschillen. Volgens De Hart is deze uitkomst in contrast met het publieke debat.   
@@ -115,7 +115,7 @@ Datum: 22-11-2017
 Geraadpleegd op: 07-09-2020  
 Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/draagvlak-voor-traditionele-zwarte-piet-loopt-terug/)  
 
-> **Samenvatting:**
+> **Samenvatting:**  
 > Uit een peiling van ruim 38.000 mensen concludeert Gijs Rademaker: "Je kunt duidelijk spreken van een trend. In de afgelopen vijf jaar is het draagvlak voor de traditionele Zwarte Piet afgebrokkeld met 20 procent.'   
 > Uit de cijfers is duidelijk op te maken (tot en met 2017) dat steeds meer mensen er minder zich vasthouden aan de oude traditie. Wel blijft nog steeds de meerderheid ervan overtuigd dat deze traditie niet moet worden aangepast.  
 >   
@@ -159,7 +159,7 @@ Door: Celal Altuntas
 Datum: 23 oktober 2018  
 Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig)  
 
-> **Samenvatting:**  
+> **Samenvatting:**   
 > In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
 > Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Celal. 
 
