@@ -27,7 +27,9 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 4. Waarom zijn mensen voor het feest?  
 
 ## Zoektermen
-
+Hieronder een overzicht van mijn zoekgedrag.  
+Toch was dit wel even lastig om echt te documentere, als je namelijk een wetenschappelijk artikel leest kom je via die bronnen vaak ook weer op andere artikelen. Maar volgens mij zijn de meeste wel voortgekomen uit zoekgedrag. Ik was namelijk wel ijverig mijn zoektermen aan het bijhouden om er helaas later achter te komen dat ik ook de bijbehorende bronnen per zoekgedrag moest noteren. Vandaar een iets ander schema maar dit geeft wel een goed beeld. Ik heb ook de databases op andere websites gebruikt, maar in de tabel hieronder zijn de meest gebruikte weergeven.  
+![zoekgedrag](https://user-images.githubusercontent.com/55492381/92789524-3ad1b300-f3ab-11ea-9424-046793cb0d30.jpg)
 
 ## Artikelen
 
