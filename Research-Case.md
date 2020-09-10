@@ -78,6 +78,22 @@ bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/3808
 
 
 #### Journalastieke artikelen
+  
+**Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind**  
+Door: Barbara Vollebregt  
+Datum: 26 juni 2019, 8:13  
+bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F)  
+
+> **Samenvatting**
+> Wat Nederland tot Nederland maakt is de Nederlandse taal, tradities en eigen vrijheid concludeert Barbara uit het onderzoek van het Sociaal Cultureel Planbureau. Helaas zijn deze cijfers nergens terug te vinden, en hierdoor wordt controleren erg lastig.  
+>   
+> Het is het eerste onderzoek naar de Nederlandse identiteit van het SCP. In het onderzoek zijn 5500 Nederlanders ondervraagd uit verschillende bevolkingslagen. De conclusie uit dit onderzoek is dat de meningen niet veel verschillen. Volgens De Hart is deze uitkomst in contrast met het publieke debat.   
+>   
+> Als belangrijke tradities voor onze identiteit komen Koningsdag, de Elfstedentocht, oliebollen en de Nederlandse Vlag voor. Sinterklaas staat volgens dit onderzoek op de derde plaats voor het karakteristiekst voor Nederland.  
+
+
+
+
 1. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F  
 Datum: 6-9  
 Vraag: Nederlandse identiteit  
