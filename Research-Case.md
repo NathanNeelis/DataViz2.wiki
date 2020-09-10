@@ -34,7 +34,7 @@ Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/Natha
 Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capaciteiten, of kwaliteiten specifiek tot dat ras heeft. Voornamelijk zo dat dit ras hierdoor onderscheiden wordt als minder goed of beter dan andere rassen (Oxford English Dictonary).
 De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaasfeest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
 
-Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland
+Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland  
 Geschreven door: Eline Mestdagh (2018)   
 Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://d1wqtxts1xzle7.cloudfront.net/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf?1567182357=&response-content-disposition=inline%3B+filename%3DOver_Zwarte_Piet_Erkenning_en_Historisch.pdf&Expires=1599741673&Signature=ddkWU61V7hJB0Jog6RsTBv-B~PyeTVrAKsTXzgfn9XFKBYbmuAO1qFPvX5HPtzre95zQ-W08x1RX9~eyB4zOdOQ628GV-6N9SKU0MJnwp8GNY2FoVGkQodvTFEomKUjW2nNN7Ww8DlvnAiojzwcrJ9VgLSKkUOCJ2vMD6QDf8aOEtZbqmP0wXzpjWypeqmcgN9riT3Sx6czL8nONrYVdbDKsEB2gsNZrMGi3N6XA7aYq6EPf7x~vbt6HvEUTkSJbM-BJHsPCmXv0A8q1GY9wDkcjdWQnH5en4GdeEU6qRggXiq1AYi~rvxfguOTAHpu7BE7v0UckOCt6yxZ6bsIAqw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
 
@@ -46,6 +46,15 @@ Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Neder
 > "Een gebrek aan erkenning voor het Nederlandse slavernijverleden".
 > De conclusie die Mestdagh trekt in de discussie tegen Zwarte Piet is dat het een manifestatie is van wat internationale academici 'erkenningspolitiek' noemen. Hij toont aan hoe Zwarte Piet moet worden bestudeerd in de context van een veel oudere strijd van Afro-Nederlanders. Zij streven naar aanvaarding als evenwaardige Nederlandse Burgers. Belangrijk daarin is dat 'hun' geschiedenis, inclusief het Nederlandse slavernij verleden, als een volwaardig onderdeel van het Nederlandse verleden en heden wordt erkend.
 
+Artikel: Vragen over Zwarte Piet  
+gepubliceerd op 30-11-2018; herziene versie van een tekst uit 2013  
+Geschreven door: Meertens Instituut  
+Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/faq/145825-vragen-over-zwarte-piet)  
+
+> **Korte Samenvatting**  
+> De kritiek op de figuur van Zwarte Piet bestaat al minstens sinds 1930. In de 21ste eeuw is controverse uitgegroeid tot een landelijke kwestie die het hele jaar door een rol speelt. Met name sinds 2008 zijn de voorstanders van Zwarte Piet zich gaan organiseren. In 2014 werd de Stichting Sint & Pientengilde opgericht, die zich als 'hoeders van het Sinterklaasfeest' bestempelde.  
+> Sinds 2015 is het Sinterklaasfeest ook cultureel erfgoed geworden.  
+> In de geschiedenis van het Sinterklaasfeest komt naar voren dat de eerste afbeelding uit 1850 komt en deze komt voor in het prentenboek van Jan Schenkmans. Voor Schenkmans was de zwarte piet niet zwart van roet, maar zwart van kleur. Dit is een belangrijk punt in de Zwarte Piet controverse en de voorstanders claimen dat de Zwarte Piet zwart is van roet door de schoorsteen. Vandaar ook de hedendaagse roetveegpiet.  
 
 #### Journalastieke artikelen
 1. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F  
