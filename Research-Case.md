@@ -37,7 +37,7 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 Geschreven door: Nancy Jouwe  
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
-Bron: [Wetenschappelijk artikel 1: Gevangen in een paradox: racisme in Nederland](https://d1wqtxts1xzle7.cloudfront.net/41881225/Racisme_Paradox_NJ.pdf?1454407107=&response-content-disposition=inline%3B+filename%3DGevangen_in_een_paradox_racisme_in_Neder.pdf&Expires=1599768221&Signature=Tc22yWbhKsXBta4oCvm3jczJIDMRjBhc2CR70y2rzcT-UGlP9S-S3BvPKlwi~ulMMy6T2OtO2AXF~FLo5wUoWCu1aEZllBZsonuResfp2QgpODk0p6nA~1jvPdmwMn4lE6tan1I53wlENrnaAmY07H6l3G4VH1oYEcrWljIO2aif46--66B-lN-T7dFe03zwyGW-9AtnG~jR4UqJ55qbwXecs9~IV9cNLJpXe0Bh9SuD8RsEaBUL7m~c3zhHcW7Fc5qLELLneT9aXIbX4PhvcgiMWTqPClDR429lrTW1A3CM4dt-p~JdPJXFe3aUkC3~~u4gTsDFBeMKtC9wxiFvpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
+Bron: [Gevangen in een paradox: racisme in Nederland](https://d1wqtxts1xzle7.cloudfront.net/41881225/Racisme_Paradox_NJ.pdf?1454407107=&response-content-disposition=inline%3B+filename%3DGevangen_in_een_paradox_racisme_in_Neder.pdf&Expires=1599768221&Signature=Tc22yWbhKsXBta4oCvm3jczJIDMRjBhc2CR70y2rzcT-UGlP9S-S3BvPKlwi~ulMMy6T2OtO2AXF~FLo5wUoWCu1aEZllBZsonuResfp2QgpODk0p6nA~1jvPdmwMn4lE6tan1I53wlENrnaAmY07H6l3G4VH1oYEcrWljIO2aif46--66B-lN-T7dFe03zwyGW-9AtnG~jR4UqJ55qbwXecs9~IV9cNLJpXe0Bh9SuD8RsEaBUL7m~c3zhHcW7Fc5qLELLneT9aXIbX4PhvcgiMWTqPClDR429lrTW1A3CM4dt-p~JdPJXFe3aUkC3~~u4gTsDFBeMKtC9wxiFvpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
 Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
 
 > **Korte samenvatting:**  
