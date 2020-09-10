@@ -5,10 +5,10 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 ## Inhoudsopgave
 [Mindmap](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#mindmap)  
 [Onderzoeksvragen](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#Onderzoeksvragen)  
-[Zoektermen]()
-[Wetenschappelijke artikelen]()  
-[Journalistieke artikelen]()  
-[Datasets]()   
+[Zoektermen](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#Zoektermen)
+[Wetenschappelijke artikelen](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#wetenschappelijke-artikelen)  
+[Journalastieke artikelen](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#Journalastieke-artikelen)  
+[Datasets](https://github.com/NathanNeelis/DataViz2/wiki/Research-Case#datasets)   
 
 
 ### MindMap  
