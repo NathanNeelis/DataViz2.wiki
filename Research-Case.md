@@ -2,6 +2,15 @@
 Gekregen onderwerp:  Identiteit  
 Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
 
+## Inhoudsopgave
+[Mindmap]()  
+[Onderzoeksvragen]()  
+[Zoektermen]()
+[Wetenschappelijke artikelen]()  
+[Journalistieke artikelen]()  
+[Datasets]()   
+
+
 ### MindMap  
 [Link naar het Miroboard](https://miro.com/app/board/o9J_km4L6-I=/) met de mindmap.  
 ![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)
@@ -16,6 +25,9 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 2. Wat is de Nederlandse identiteit?  
 3. Waarom zijn mensen tegen het feest?  
 4. Waarom zijn mensen voor het feest?  
+
+## Zoektermen
+
 
 ## Artikelen
 
@@ -180,9 +192,20 @@ Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit
 > Hieronder een afbeelding van het uiterlijk van Pieten bij de intochten door het land.  
 > ![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)
 
+**Dataset: Bevolking met niet-westerse migratieachtergrond, 2020**  
+Datum: januari 2020  
+Door: CBS  
+Bron: [Dataset](https://www.cbs.nl/nl-nl/dossier/dossier-asiel-migratie-en-integratie/hoeveel-mensen-met-een-migratieachtergrond-wonen-in-nederland-)  
 
-### Zoekgeschiedenis
-##### Zoekwoorden
+> **Samenvatting:**  
+> Uit deze data is te lezen in welke regio er hoeveel mensen met een niet-westerse migratieachtergrond wonen in 2020. Dit is interessant omdat ik nu de data kan vergelijken met de data van de pietenmonitor 2019. Helaas kan ik hier de ruwe data niet van vinden maar via de data visualisatie kan je toch al een hoop aflezen.  
+> Wat mij opviel in de pietenmonitor 2019 dat in de randstand het minst zwarte pieten te zien zijn. Als je dit vergelijkt met de data over de bevolking met een niet-westerse migratieachtergrond kan je de conclusie trekken dat een mogelijke reden dat Zwarte Piet weinig voorkomt in de randstad het aantal niet-westerse migranten zijn die daar wonen.
+
+#### Berekeningen
+Om de ruwe data te lezen heb ik naast de visualisatie uit het artikel de data in Excel geladen om zo een top 20 aan regio's met mensen van een niet-westerse migratieachtergrond te weergeven. Deze staan hieronder.
+
+<img width="968" alt="top20_nietWesterseMigranten_staaf" src="https://user-images.githubusercontent.com/55492381/92782028-ed524780-f3a4-11ea-929d-fa7107b7a83b.png">
+<img width="773" alt="top20_nietWesterseMigranten" src="https://user-images.githubusercontent.com/55492381/92782039-efb4a180-f3a4-11ea-832f-562c4567181a.png">
 
 
 
