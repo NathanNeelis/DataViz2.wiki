@@ -151,7 +151,17 @@ Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.
 > **Samenvatting:**  
 > Twee op de drie mensen wil Zwarte Piet houden. Blijkt uit onderzoek van EenVandaag.
 > De afgelopen jaren wilden steeds minder mensen vasthouden aan de traditionele Zwarte Piet, maar die trend stop dit jaar. Een veel voorkomende reden is de felheid waarmee de Anti-Piet demonstranten hun gelijk proberen te halen. Mensen hebben het gevoel dat dit steeds fanatieker en brutaler wordt. Zelfs de mensen die snappen waar de onvrede vandaan komt, zijn koppiger geworden. De ondervraagden nee het zeer kwalijk dat kinderen getuige moeten zijn van het gedoe rond het sinterklaasfeest. Vooral demonstraties tijdens de intocht gaan echt te ver. Zelfs als dit vreedzaam verloopt is toch 67 procent het hier mee oneens.  
-> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.   
+> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.  
+
+
+**Artikel: Voor- en tegenstanders van Zwarte Piet zijn beide racistisch en discriminerend bezig**  
+Door: Celal Altuntas  
+Datum: 23 oktober 2018  
+Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig)  
+
+> **Samenvatting:**  
+> In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
+> Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Celal. 
 
 ## Datasets
 
