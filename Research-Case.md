@@ -169,19 +169,19 @@ Door: Labyrinth onderzoek & Advies
 Datum: 4 december 2019  
 Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit/)  
 
-**Samenvatting:**  
-Bij intochten en winkels in de Randstad is de traditionele Zwarte Piet op grote schaal ingeruild voor roetveeg- en andere Pieten. Buiten de randstad is slechts zeer sporadisch een verandering in de viering waar te nemen.  
-  
-In de zeven principale hoofdsteden waren tijdens de intocht verschillende Pieten aanwezig.  
-* Alleen Zwarte Pieten: Assen, Lelystad en Leeuwarden.
-* Roetveegpiet meerderheid: Amsterdam, Utrecht, Apeldoorn en Haarlem
-* Pieten zonder schmink in meerderheid: Rotterdam
-* In dorpen (14) werden tijdens de intocht alleen Zwarte pieten gezien.
-  
-Naast intochten zijn over deze plaatsen ook (86) winkels bezocht. Zowel grote ketens als AH, Hema en Kruidvat als kleinere winkels. In de dorpen is de aankleding met Pieten meer zichtbaar dan in steden. In dorpen wordt in 77% van de gevallen nog een Zwarte Piet getoond en in steden is dit maar 36%. In winkels in de randstad zijn Zwarte Pieten bijna niet meer zichtbaar. Geen van de bezochte winkels toonde een Zwarte Piet. Buiten de randstad toont 56% van de winkels een piet waarvan 42% zwart.  
-  
-Hieronder een afbeelding van het uiterlijk van Pieten bij de intochten door het land.  
-![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)
+> **Samenvatting:**  
+> Bij intochten en winkels in de Randstad is de traditionele Zwarte Piet op grote schaal ingeruild voor roetveeg- en andere Pieten. Buiten de randstad is slechts zeer sporadisch een verandering in de viering waar te nemen.  
+>   
+> In de zeven principale hoofdsteden waren tijdens de intocht verschillende Pieten aanwezig.  
+> * Alleen Zwarte Pieten: Assen, Lelystad en Leeuwarden.
+> * Roetveegpiet meerderheid: Amsterdam, Utrecht, Apeldoorn en Haarlem
+> * Pieten zonder schmink in meerderheid: Rotterdam
+> * In dorpen (14) werden tijdens de intocht alleen Zwarte pieten gezien.
+>   
+> Naast intochten zijn over deze plaatsen ook (86) winkels bezocht. Zowel grote ketens als AH, Hema en Kruidvat als kleinere winkels. In de dorpen is de aankleding met Pieten meer zichtbaar dan in steden. In dorpen wordt in 77% van de gevallen nog een Zwarte Piet getoond en in steden is dit maar 36%. In winkels in de randstad zijn Zwarte Pieten bijna niet meer zichtbaar. Geen van de bezochte winkels toonde een Zwarte Piet. Buiten de randstad toont 56% van de winkels een piet waarvan 42% zwart.  
+>   
+> Hieronder een afbeelding van het uiterlijk van Pieten bij de intochten door het land.  
+> ![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)
 
 
 ### Zoekgeschiedenis
