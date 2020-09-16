@@ -49,7 +49,7 @@ De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog 
 **Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland**  
 Geschreven door: Eline Mestdagh (2018)  
 Geraadpleegd op: 10-09-2020   
-Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](http://www.academia.edu/download/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf)  
+Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://www.academia.edu/39774197/Over_Zwarte_Piet_Erkenning_en_Historisch_Onrecht_in_Postkoloniaal_Nederland)  
 
 > **Samenvatting:**  
 > Het sinterklaas feest:  
