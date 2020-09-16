@@ -1,7 +1,7 @@
 ## Artikel: Gevangen in een paradox racisme in Nederland  
 Geschreven door: Nancy Jouwe  
 Op: 02-2016 (PDF meta data)  
-Bron: [Wetenschappelijk artikel 1: Gevangen in een paradox: racisme in Nederland](https://d1wqtxts1xzle7.cloudfront.net/41881225/Racisme_Paradox_NJ.pdf?1454407107=&response-content-disposition=inline%3B+filename%3DGevangen_in_een_paradox_racisme_in_Neder.pdf&Expires=1599729950&Signature=aNjyBybeePydPCqbUPdNtXAGCUWaF0qFlGgTvoWe2KaPwVMvg0IT2lnD0h155Lvq0umhlq0kWv92zWKhxNNe2qmoVkwXjCVn0ZaGKAOs1jxHx8w03jbM1d1d0rxeGFlynKpUIxh4uuJNGmgHB0AtWBuDTqwHGzNqoKPFouGgrjHJvIoTUyr1ajXY9WU4KjSz0azjxSM9czgZaxoe9i8wm09dkDOUW-hFDAO~X~i0J1eEwaHjLnKs0ZY3fjwGGbinfStvHw9izUaDBonRrvIjeo9I96PIHgbuSLjDHlD3z1QgMBu-gPhnIY6hXM1YJ-CSGt-qKzJMsv7krcXBbFqAqA__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA) 
+Bron: [Wetenschappelijk artikel 1: Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland) 
 
 ##### Het artikel begint met een inleiding op Racisme. Wat is racisme?  
 Volgens de Oxford English Dictonary:  
