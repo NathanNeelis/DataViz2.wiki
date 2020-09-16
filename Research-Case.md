@@ -39,7 +39,7 @@ Toch was dit wel even lastig om echt te documentere, als je namelijk een wetensc
 Geschreven door: Nancy Jouwe  
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
-Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/download/41881225/Racisme_Paradox_NJ.pdf)  
+Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland)  
 Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
 
 > **Korte samenvatting:**  
