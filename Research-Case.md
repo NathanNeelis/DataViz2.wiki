@@ -39,7 +39,7 @@ Toch was dit wel even lastig om echt te documentere, als je namelijk een wetensc
 Geschreven door: Nancy Jouwe  
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
-Bron: [Gevangen in een paradox: racisme in Nederland](https://d1wqtxts1xzle7.cloudfront.net/41881225/Racisme_Paradox_NJ.pdf?1454407107=&response-content-disposition=inline%3B+filename%3DGevangen_in_een_paradox_racisme_in_Neder.pdf&Expires=1599768221&Signature=Tc22yWbhKsXBta4oCvm3jczJIDMRjBhc2CR70y2rzcT-UGlP9S-S3BvPKlwi~ulMMy6T2OtO2AXF~FLo5wUoWCu1aEZllBZsonuResfp2QgpODk0p6nA~1jvPdmwMn4lE6tan1I53wlENrnaAmY07H6l3G4VH1oYEcrWljIO2aif46--66B-lN-T7dFe03zwyGW-9AtnG~jR4UqJ55qbwXecs9~IV9cNLJpXe0Bh9SuD8RsEaBUL7m~c3zhHcW7Fc5qLELLneT9aXIbX4PhvcgiMWTqPClDR429lrTW1A3CM4dt-p~JdPJXFe3aUkC3~~u4gTsDFBeMKtC9wxiFvpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
+Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/download/41881225/Racisme_Paradox_NJ.pdf)  
 Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
 
 > **Korte samenvatting:**  
@@ -49,7 +49,7 @@ De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog 
 **Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland**  
 Geschreven door: Eline Mestdagh (2018)  
 Geraadpleegd op: 10-09-2020   
-Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://d1wqtxts1xzle7.cloudfront.net/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf?1567182357=&response-content-disposition=inline%3B+filename%3DOver_Zwarte_Piet_Erkenning_en_Historisch.pdf&Expires=1599741673&Signature=ddkWU61V7hJB0Jog6RsTBv-B~PyeTVrAKsTXzgfn9XFKBYbmuAO1qFPvX5HPtzre95zQ-W08x1RX9~eyB4zOdOQ628GV-6N9SKU0MJnwp8GNY2FoVGkQodvTFEomKUjW2nNN7Ww8DlvnAiojzwcrJ9VgLSKkUOCJ2vMD6QDf8aOEtZbqmP0wXzpjWypeqmcgN9riT3Sx6czL8nONrYVdbDKsEB2gsNZrMGi3N6XA7aYq6EPf7x~vbt6HvEUTkSJbM-BJHsPCmXv0A8q1GY9wDkcjdWQnH5en4GdeEU6qRggXiq1AYi~rvxfguOTAHpu7BE7v0UckOCt6yxZ6bsIAqw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
+Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](http://www.academia.edu/download/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf)  
 
 > **Samenvatting:**  
 > Het sinterklaas feest:  
