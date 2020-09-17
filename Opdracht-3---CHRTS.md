@@ -1,5 +1,12 @@
-## Categorical charts
+# Categorical charts
 ### Uitgewerkte Chart **Categorical**
+**Chart:** Proportional symbol chart  
+**Voordelen:** Overzichtelijk en snel te scannen.  
+**Nadelen:** Beperkte hoeveelheid informatie (variabelen).   
+**Conclusie:** Deze methode is handig om snel grote verschillen uit te beelden voor +/- 5 tot 10 verschillende data's.  
+
+#### Hoeveel KG per kleur product  
+![C-DEF](https://user-images.githubusercontent.com/55492381/93491614-31e06480-f90a-11ea-983e-7fb84b8a04e4.jpg)  
 
 
 #### (5) Schetsen **Categorical**
@@ -14,9 +21,14 @@
 ![C-4](https://user-images.githubusercontent.com/55492381/93488805-0c059080-f907-11ea-9d30-c76810770efa.JPG)  
 ![C-5](https://user-images.githubusercontent.com/55492381/93488813-0e67ea80-f907-11ea-8a3b-b565a872d388.JPG)  
 
-## Hierarchical charts
+# Hierarchical charts
 ### Uitgewerkte Chart **Hierarchical**
+**Chart:** Marimeko chart   
+**Voordelen:** Een goede visualisatie van 2 variabelen. Je ziet goed de twee verschillen.  
+**Nadelen:** Beperkte hoeveelheid informatie (variabelen). Anders wordt het al snel onoverzichtelijk.  
+**Conclusie:** Deze methode is heel goed te gebruiken bij twee groepen variabelen. Snel leesbaar maar niet geschikt voor kleine details.  
 
+![H-DEF](https://user-images.githubusercontent.com/55492381/93491628-360c8200-f90a-11ea-8247-73ad7ba50cc3.jpg)
 
 #### (5) Schetsen **Hierarchical**
 1. Marimekko Chart  
@@ -31,9 +43,14 @@
 ![H-5](https://user-images.githubusercontent.com/55492381/93489468-da40f980-f907-11ea-9790-17c57ed3a466.JPG)  
 
 
-## Relational charts
+# Relational charts
 ### Uitgewerkte Chart **Relational**
+**Chart:** Scatter plot  
+**Voordelen:** Kan veel informatie en datapunten bevatten.   
+**Nadelen:** De interval van de assen kan een probleem worden. Omdat de datapunten een niet gelijke interval kunnen hebben.  
+**Conclusie:** Deze methode is handig om veel datapunten te verdelen over twee of misschien wel drie verschillende variabelen. Maar als de interval erg verschillend is kan dit ook te veel onoverzichtelijke clusters bevatten.  
 
+![R-DEF](https://user-images.githubusercontent.com/55492381/93491633-373daf00-f90a-11ea-9efb-b7c381575cc0.jpg)  
 
 #### (5) Schetsen **Relational**
 1. Scatter Plot (1)  
@@ -48,9 +65,14 @@
 ![R-5](https://user-images.githubusercontent.com/55492381/93489955-2db34780-f908-11ea-89d3-d421c55c2981.JPG)  
 
 
-## Temporal charts
+# Temporal charts
 ### Uitgewerkte Chart **Temporal**
+**Chart:** Gantt chart  
+**Voordelen:** Kan de informatie goed weergeven over een bepaalde periode.  
+**Nadelen:** Het is lastig om hier veel ingewikkelde datapunten in te verwerken. Of veel variabelen aan toe te voegen. Ook is deze voor weinig niet tijd gerelateerde informatie handig om te gebruiken.  
+Conclusie: Deze methode is perfect als je met jaartallen en de daar aanhangende datapunten moet werken. Voor niet tijd-gerelateerde variabele zie ik deze niet snel gebruikt worden.  
 
+![T-DEF](https://user-images.githubusercontent.com/55492381/93491639-386edc00-f90a-11ea-99fa-dc1afc693774.jpg)  
 
 #### (5) Schetsen **Temporal**
 1. Gantt chart 
@@ -65,9 +87,14 @@
 ![T-5](https://user-images.githubusercontent.com/55492381/93490176-70751f80-f908-11ea-8c73-7c3c7cc1d2ba.JPG)
 
    
-## Spatial charts
+# Spatial charts
 ### Uitgewerkte Chart **Spatial**
+**Chart:** Grid map  
+**Voordelen:** Overzichtelijk veel data kunnen weergeven op bepaalde locatie punten.  
+**Nadelen:** Je kan hier weinig nummerieke data aan toevoegen.  
+**Conclusie:** Handige methode om categorieen of groepen op een bepaalde locatie/plaats te weergeven.  
 
+![S-DEF](https://user-images.githubusercontent.com/55492381/93491637-37d64580-f90a-11ea-9180-015ea6e18d0a.jpg)  
 
 #### (5) Schetsen **Spatial**
 1. Grid map  
