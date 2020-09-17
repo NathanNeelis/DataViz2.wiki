@@ -28,6 +28,7 @@
 **Nadelen:** Beperkte hoeveelheid informatie (variabelen). Anders wordt het al snel onoverzichtelijk.  
 **Conclusie:** Deze methode is heel goed te gebruiken bij twee groepen variabelen. Snel leesbaar maar niet geschikt voor kleine details.  
 
+#### Welk percentage heeft een dop per houdbaarheidsjaar?   
 ![H-DEF](https://user-images.githubusercontent.com/55492381/93491628-360c8200-f90a-11ea-8247-73ad7ba50cc3.jpg)
 
 #### (5) Schetsen **Hierarchical**
@@ -50,6 +51,7 @@
 **Nadelen:** De interval van de assen kan een probleem worden. Omdat de datapunten een niet gelijke interval kunnen hebben.  
 **Conclusie:** Deze methode is handig om veel datapunten te verdelen over twee of misschien wel drie verschillende variabelen. Maar als de interval erg verschillend is kan dit ook te veel onoverzichtelijke clusters bevatten.  
 
+#### Fat in correlation with calories.   
 ![R-DEF](https://user-images.githubusercontent.com/55492381/93491633-373daf00-f90a-11ea-9efb-b7c381575cc0.jpg)  
 
 #### (5) Schetsen **Relational**
@@ -72,6 +74,7 @@
 **Nadelen:** Het is lastig om hier veel ingewikkelde datapunten in te verwerken. Of veel variabelen aan toe te voegen. Ook is deze voor weinig niet tijd gerelateerde informatie handig om te gebruiken.  
 Conclusie: Deze methode is perfect als je met jaartallen en de daar aanhangende datapunten moet werken. Voor niet tijd-gerelateerde variabele zie ik deze niet snel gebruikt worden.  
 
+#### Welke kleur producten gaan wanneer over datum?  
 ![T-DEF](https://user-images.githubusercontent.com/55492381/93491639-386edc00-f90a-11ea-99fa-dc1afc693774.jpg)  
 
 #### (5) Schetsen **Temporal**
@@ -94,6 +97,7 @@ Conclusie: Deze methode is perfect als je met jaartallen en de daar aanhangende 
 **Nadelen:** Je kan hier weinig nummerieke data aan toevoegen.  
 **Conclusie:** Handige methode om categorieen of groepen op een bepaalde locatie/plaats te weergeven.  
 
+#### Welke smaken liggen waar in de koelkast?    
 ![S-DEF](https://user-images.githubusercontent.com/55492381/93491637-37d64580-f90a-11ea-9180-015ea6e18d0a.jpg)  
 
 #### (5) Schetsen **Spatial**
