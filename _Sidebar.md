@@ -3,7 +3,8 @@
 ##### [:tv: S H O W](https://github.com/NathanNeelis/DataViz2/wiki/S-H-O-W-conferentie)  
 ##### [:walking:  Datawalk](https://github.com/NathanNeelis/DataViz2/wiki/Datawalk)  
 ##### [:1234:  Encoding & Representation](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-2-Encoding-en-Representation)
-##### [:bar_chart:  CHRTS](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-3---CHRTS)
+##### [:bar_chart:  CHRTS](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-3---CHRTS)  
+##### [:information_source:  Editoral Thinking](https://github.com/NathanNeelis/DataViz2/wiki/Editoral-Thinking)  
 
 
 
