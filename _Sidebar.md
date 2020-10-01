@@ -4,7 +4,7 @@
 ##### :raised_hand:  Opdracht 1   
 > ##### [:walking:  Datawalk](https://github.com/NathanNeelis/DataViz2/wiki/Datawalk)  
 ##### :raised_hand:  Opdracht 2  
-> ##### [:1234:  Encoding & Representation](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-2-Encoding-en-Representation)  
+> ##### [:1234:  Encoding](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-2-Encoding-en-Representation)  
 ##### :raised_hand:  Opdracht 3  
 > ##### [:bar_chart:  CHRTS](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-3---CHRTS)  
 ##### :raised_hand:  Opdracht 4   
