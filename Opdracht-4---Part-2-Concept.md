@@ -12,7 +12,7 @@ Hier wil ik de hoofdvraag op tonen met een inleiding op het onderwerp.
 Hier komt de eerste subvraag: **Hebben studenten meer vaste lasten als ze een bijbaan hebben?**  
 De datavisualisatie is een stacked barchart met de data: abonnement Vs bijbaan.  
 
-![1 StackedBarChart](https://user-images.githubusercontent.com/55492381/94821955-738d0700-0402-11eb-92fa-7cdf7208a139.jpg)
+![1 StackedBarChart-extra](https://user-images.githubusercontent.com/55492381/94824217-1050a400-0405-11eb-8cfb-448db5419409.jpg)  
 
 ## Screen 3
 Hier komt de tweede subvraag: **Geeft het aantal werkuren meer stres?**  
