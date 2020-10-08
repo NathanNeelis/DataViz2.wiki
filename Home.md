@@ -11,4 +11,4 @@ Jaar 20/21 Klas ID4
 ##### :raised_hand:  Opdracht 4   
 > ##### [:information_source:  Editoral Thinking](https://github.com/NathanNeelis/DataViz2/wiki/Editoral-Thinking)   
 > ##### [:man_artist:  Concept](https://github.com/NathanNeelis/DataViz2/wiki/Opdracht-4---Part-2-Concept)   
-> ##### [:desktop_computer:  Final]()   
+> ##### [:desktop_computer:  Final](https://github.com/NathanNeelis/DataViz2/wiki/Eindopdracht)   
